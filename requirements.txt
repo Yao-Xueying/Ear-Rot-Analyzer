@@ -1,0 +1,6 @@
+numpy==2.4.3
+PyQt5==5.15.11
+pyqt5-sip==12.18.0
+opencv-python==4.13.0.90
+onnxruntime==1.23.2
+spectral==0.24
